@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "sjtu": {
+      "command": "python",
+      "args": ["-m", "sjtu_mcp.server"],
+      "env": {
+        "SJTU_API_BASE_URL": "https://models.sjtu.edu.cn/api/v1",
+        "SJTU_API_KEY": "your-api-key",
+        "SJTU_DEFAULT_TEXT_MODEL": "deepseek-chat",
+        "SJTU_DEFAULT_REASONING_MODEL": "deepseek-reasoner",
+        "SJTU_DEFAULT_VISION_MODEL": "qwen3vl",
+        "SJTU_REQUEST_TIMEOUT": "180"
+      }
+    }
+  }
+}
